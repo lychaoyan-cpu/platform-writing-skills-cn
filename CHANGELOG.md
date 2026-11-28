@@ -7,7 +7,17 @@ All notable changes to this project will be documented in this file. The format 
 ### Planned
 
 - Extend platform field adapters while keeping publishing out of scope.
-- Improve security checks while controlling false positives.
+
+## [1.4.0] - 2026-11-28
+
+### Added
+
+- Secret-scan regression tests (`tests/test_secret_scan.py`): seven constructed true positives (one per pattern family) and benign near misses — short token look-alikes, environment references, angle-bracket placeholders, documented placeholder values, and ordinary prose. All samples are synthetic and assembled by concatenation so the test file itself never contains a credential-shaped literal; the suite grows from 29 to 44 tests.
+- A placeholder exemption for the `assigned-secret` pattern only: values that are obviously documentation placeholders (for example `example-…`, `changeme-…`, `your-…`, repeated characters) no longer raise a finding. The high-confidence token patterns (private keys, GitHub/OpenAI/AWS/Google/Slack tokens) are never exempted, and the private denylist mechanism (`PUBLICATION_DENYLIST_FILE`) is unchanged and now covered by tests.
+
+### Changed
+
+- Repository validator now also requires the v1.4.0 release notes.
 
 ## [1.3.0] - 2026-11-14
 

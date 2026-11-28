@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "platform-writing-skills-cn",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "license": "MIT",
   "skill_count": 17,
   "platform_count": 16,
@@ -117,7 +117,7 @@
       "path": "skills/platform-writing-orchestrator"
     }
   ],
-  "file_count": 92,
+  "file_count": 94,
   "files": [
     {
       "path": ".gitattributes",
@@ -156,8 +156,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3525,
-      "sha256": "92e077546d73f01f36be4d2720a29b7dd87834381c3ff0601f0ea23a12729983"
+      "bytes": 4455,
+      "sha256": "48b9a77b7ca0ba71521de951ac1b2d0bdf6fdc9b2694097336cb645b356cb320"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -176,18 +176,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 5814,
-      "sha256": "60301b7a524d38fd925c53fc951dafac6523b3695832fc52ce86085a6a1d92b7"
+      "bytes": 6395,
+      "sha256": "86732eefd4eee4d09aaaeac1fe2f5348cffada7c0694d088695a43c07dc52049"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 7421,
-      "sha256": "88efb4630cc4188b0eda62ae5492218e210ad4886913bc5b5bbf1e7c10a34479"
+      "bytes": 7959,
+      "sha256": "250fabb3afe80482fd3e05a6edb117424bede3427da80ea6e72a073016b81779"
     },
     {
       "path": "SECURITY.md",
-      "bytes": 983,
-      "sha256": "ee0b8607fe7096aa5f2cdffaa4a7d2374d1a911553ce1799c641d51a40e5bfdf"
+      "bytes": 1234,
+      "sha256": "90f49db50de1a30e911affb5d0868bc92ac6537568a4cc0f7c20084abd6df03c"
     },
     {
       "path": "config/platforms.json",
@@ -197,7 +197,7 @@
     {
       "path": "config/repository.json",
       "bytes": 465,
-      "sha256": "16dac95482c6a2016102a6526b77790daa8e4f37899688653d8565dc6a5fe05e"
+      "sha256": "43155f03fcddac580a2c267bb8ec5295d30a4503834000e7af1393b172b862c6"
     },
     {
       "path": "docs/adding-platform.md",
@@ -233,6 +233,11 @@
       "path": "docs/releases/v1.3.0.md",
       "bytes": 2105,
       "sha256": "f207ec88821cad86fd7ee9a1e8c70836e7ac3c9abfe2805ccfd5e36b27ff1bb5"
+    },
+    {
+      "path": "docs/releases/v1.4.0.md",
+      "bytes": 2324,
+      "sha256": "16da0f5bf89db47fc4386a2927225b0c5f3fce57c77d7cec69f7fa9c29d7dcfa"
     },
     {
       "path": "docs/security-audit.md",
@@ -301,8 +306,8 @@
     },
     {
       "path": "scripts/validate_repository.py",
-      "bytes": 11524,
-      "sha256": "46035b60ed1d455647c0dfcb6bc2a827a084cf3dae765351c9984a7990c3312c"
+      "bytes": 12156,
+      "sha256": "82b154ec52f4c1c5a50d10dfc16ce3e8bdcd3a27779a63a53348157734c03ee3"
     },
     {
       "path": "skills/platform-write-baijiahao/SKILL.md",
@@ -573,6 +578,11 @@
       "path": "tests/test_output_contract_validator.py",
       "bytes": 3205,
       "sha256": "396ee013e80aaeff90d265eb2d69a661d9665a762e8c3474b28540b3cce9c7ac"
+    },
+    {
+      "path": "tests/test_secret_scan.py",
+      "bytes": 4675,
+      "sha256": "10ddd882005c52a27144faef487331146a2132d0653f90456dc8f70914c08fa0"
     },
     {
       "path": "tests/test_validator.py",

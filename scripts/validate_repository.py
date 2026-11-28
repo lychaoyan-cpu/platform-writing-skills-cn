@@ -35,6 +35,7 @@ REQUIRED_FILES = {
     "docs/releases/v1.1.0.md",
     "docs/releases/v1.2.0.md",
     "docs/releases/v1.3.0.md",
+    "docs/releases/v1.4.0.md",
     "scripts/check_behavioral_fixture.py",
     "scripts/validate_fact_packet.py",
     "scripts/validate_output_contract.py",
@@ -55,9 +56,16 @@ SECRET_PATTERNS = {
     "slack-token": re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{20,}\b"),
     "assigned-secret": re.compile(
         r"(?i)\b(?:api[_-]?key|access[_-]?token|auth[_-]?token|password|passwd|client[_-]?secret)\b"
-        r"\s*[:=]\s*[\"']?(?!\$\{|\{\{|<)[A-Za-z0-9_./+=-]{16,}"
+        r"\s*[:=]\s*[\"']?(?!\$\{|\{\{|<)(?P<value>[A-Za-z0-9_./+=-]{16,})"
     ),
 }
+# Values that are obviously documentation placeholders rather than real
+# credentials. Only the assigned-secret pattern consults this list; the
+# high-confidence token patterns above are never exempted.
+PLACEHOLDER_VALUE_RE = re.compile(
+    r"(?i)example|placeholder|changeme|your[-_]|redacted|dummy|sample"
+    r"|x{4,}|0{8,}|^(.)\1{7,}$"
+)
 
 
 def public_files() -> list[Path]:
@@ -112,7 +120,12 @@ def scan_text(text: str) -> list[str]:
     if HOME_ABSOLUTE_RE.search(text):
         findings.append("machine-local home path")
     for label, pattern in SECRET_PATTERNS.items():
-        if pattern.search(text):
+        if label == "assigned-secret":
+            for match in pattern.finditer(text):
+                if not PLACEHOLDER_VALUE_RE.search(match.group("value")):
+                    findings.append(f"possible {label}")
+                    break
+        elif pattern.search(text):
             findings.append(f"possible {label}")
     return findings
 

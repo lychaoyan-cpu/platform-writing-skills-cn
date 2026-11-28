@@ -92,6 +92,10 @@ python scripts/check_behavioral_fixture.py path/to/scenario.json
 
 With no argument it checks the bundled scenario in `tests/fixtures/`. The checker validates the packet and drafts with the repository's own validators, then asserts structural properties — routing coverage, fact-id grounding, unknown facts staying unknown, no promotional tail, preserved evidence status, and unexecuted checks staying UNKNOWN — instead of matching fixed wording. Every failure names the property that broke.
 
+## Secret-scan controls
+
+`scripts/validate_repository.py` scans every text file for high-confidence secret shapes (private-key headers and GitHub/OpenAI/AWS/Google/Slack token formats) plus `key = value` assignments with real-looking values. Documentation placeholders in assignments — values containing `example`, `changeme`, `your-`, or repeated characters — are exempt so contributors are not trained to ignore the check; the token patterns are never exempted. Regression tests for both true positives and benign near misses live in `tests/test_secret_scan.py`, and the private denylist (`PUBLICATION_DENYLIST_FILE`) works as before.
+
 ## Add a platform
 
 Create a `platform-write-<id>` skill, add UI metadata, register it in `config/platforms.json` and the orchestrator routing table, then rebuild and validate the manifest. Do not present editorial preferences as official platform rules. See [docs/adding-platform.md](docs/adding-platform.md).
@@ -99,7 +103,6 @@ Create a `platform-write-<id>` skill, add UI metadata, register it in `config/pl
 ## Roadmap
 
 - Extend platform field adapters while keeping publishing out of scope.
-- Improve security checks while controlling false positives.
 
 Roadmap items are plans, not shipped capabilities.
 

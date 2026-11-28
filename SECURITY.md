@@ -16,4 +16,4 @@
 
 ## Repository safeguards
 
-`scripts/validate_repository.py` 会检查常见 Secret 形态、私钥头、本机绝对路径、重复内容和 manifest 哈希。自动扫描不能证明绝对安全，提交者仍需人工审查来源、许可和业务数据。
+`scripts/validate_repository.py` 会检查常见 Secret 形态、私钥头、本机绝对路径、重复内容和 manifest 哈希。其中 `key = value` 赋值检查对明显是文档占位符的值（如含 `example`、`changeme`、`your-` 或重复字符）予以豁免以减少误报；Token 类高置信度模式永不豁免，相关回归测试见 `tests/test_secret_scan.py`。自动扫描不能证明绝对安全，提交者仍需人工审查来源、许可和业务数据。

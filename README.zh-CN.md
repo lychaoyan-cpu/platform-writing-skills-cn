@@ -133,6 +133,10 @@ python scripts/check_behavioral_fixture.py path/to/scenario.json
 
 不带参数时检查 `tests/fixtures/` 中的自带场景。检查器先用仓库自带的校验器校验事实包与草稿，再断言草稿必须保持的结构属性——路由覆盖、事实编号有据、未知事实不写成定数、无推广收尾、证据状态不被改写、未执行的检查保持 UNKNOWN——而不是比对固定措辞。每次失败都会点名坏掉的属性。
 
+## Secret 扫描与误报控制
+
+`scripts/validate_repository.py` 会扫描每个文本文件中的高置信度 Secret 形态（私钥头、GitHub/OpenAI/AWS/Google/Slack Token 格式），以及值看起来像真实凭据的 `key = value` 赋值。赋值中的文档占位符——值含 `example`、`changeme`、`your-` 或为重复字符——予以豁免，避免贡献者被误报训练得无视检查；Token 类模式永不豁免。真阳性与良性近似样本的回归测试在 `tests/test_secret_scan.py`，私有 denylist（`PUBLICATION_DENYLIST_FILE`）行为不变。
+
 ## 扩展新平台
 
 1. 从现有平台 Skill 的结构开始，但重新写平台特有组织方式。
@@ -146,7 +150,6 @@ python scripts/check_behavioral_fixture.py path/to/scenario.json
 ## Roadmap
 
 - 增加更多平台字段适配，同时保持写作与发布分离。
-- 持续更新安全规则并减少误报。
 
 Roadmap 是维护计划，不代表功能已经交付。
 
