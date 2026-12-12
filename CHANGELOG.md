@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+### Added
+
+- macOS / Linux (bash) install instructions in `README.md` and `README.zh-CN.md`; installation was previously documented for Windows PowerShell only.
+
 ### Planned
 
 - Extend platform field adapters while keeping publishing out of scope.

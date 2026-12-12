@@ -41,10 +41,21 @@ platform-writing-orchestrator
 
 克隆仓库后，把 `skills/` 下需要的目录复制到 Codex 可发现的 Skill 目录。平台 Skill 依赖总编公共参考，建议安装总编和所需平台 Skill：
 
+Windows（PowerShell）：
+
 ```powershell
 git clone https://github.com/lychaoyan-cpu/platform-writing-skills-cn.git
 Copy-Item -Recurse platform-writing-skills-cn/skills/platform-writing-orchestrator $env:CODEX_HOME/skills/
 Copy-Item -Recurse platform-writing-skills-cn/skills/platform-write-zhihu $env:CODEX_HOME/skills/
+```
+
+macOS / Linux：
+
+```bash
+git clone https://github.com/lychaoyan-cpu/platform-writing-skills-cn.git
+mkdir -p "$CODEX_HOME/skills"
+cp -R platform-writing-skills-cn/skills/platform-writing-orchestrator "$CODEX_HOME/skills/"
+cp -R platform-writing-skills-cn/skills/platform-write-zhihu "$CODEX_HOME/skills/"
 ```
 
 如果未设置 `CODEX_HOME`，请使用你的 Codex 配置所指定的 Skill 目录。复制后重新启动或刷新 Skill 注册表。

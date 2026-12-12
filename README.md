@@ -24,10 +24,21 @@ The project does not operate accounts and does not promise approval, recommendat
 
 Clone the repository and copy the orchestrator plus the platform skills you need into your Codex skill directory:
 
+On Windows (PowerShell):
+
 ```powershell
 git clone https://github.com/lychaoyan-cpu/platform-writing-skills-cn.git
 Copy-Item -Recurse platform-writing-skills-cn/skills/platform-writing-orchestrator $env:CODEX_HOME/skills/
 Copy-Item -Recurse platform-writing-skills-cn/skills/platform-write-zhihu $env:CODEX_HOME/skills/
+```
+
+On macOS / Linux:
+
+```bash
+git clone https://github.com/lychaoyan-cpu/platform-writing-skills-cn.git
+mkdir -p "$CODEX_HOME/skills"
+cp -R platform-writing-skills-cn/skills/platform-writing-orchestrator "$CODEX_HOME/skills/"
+cp -R platform-writing-skills-cn/skills/platform-write-zhihu "$CODEX_HOME/skills/"
 ```
 
 Use your configured skill directory if `CODEX_HOME` is not set, then refresh the skill registry.

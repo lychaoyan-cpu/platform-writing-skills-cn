@@ -156,8 +156,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4455,
-      "sha256": "48b9a77b7ca0ba71521de951ac1b2d0bdf6fdc9b2694097336cb645b356cb320"
+      "bytes": 4617,
+      "sha256": "e4e8296832c08c9ece268a8a03c6a272d13618f49a3c81556e9d22c7493ef8db"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -176,13 +176,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 6395,
-      "sha256": "86732eefd4eee4d09aaaeac1fe2f5348cffada7c0694d088695a43c07dc52049"
+      "bytes": 6732,
+      "sha256": "e5450cd31ff149a17923de0f0352b5a32f04025208c5facb782a96006a05ce6f"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 7959,
-      "sha256": "250fabb3afe80482fd3e05a6edb117424bede3427da80ea6e72a073016b81779"
+      "bytes": 8297,
+      "sha256": "56b4f1a14766a201f7ffdbaedcdd54ddce4d394463c42aa7efc43465e42f4083"
     },
     {
       "path": "SECURITY.md",
