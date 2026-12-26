@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "note": "Editorial output fields declared by each platform skill (step 5 of its SKILL.md), extracted verbatim so adapters can consume them without parsing prose. Every platform also returns a separate review record. Field lengths and image sizes follow the actual publishing page at task time and are deliberately not hardcoded here. Publishing, login, and account operations stay out of scope.",
+  "review_record": "separate",
+  "platforms": [
+    {
+      "id": "dayu",
+      "skill": "platform-write-dayu",
+      "fields": [
+        "title",
+        "body",
+        "sources"
+      ]
+    },
+    {
+      "id": "wechat",
+      "skill": "platform-write-wechat",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "sources",
+        "cover_brief"
+      ]
+    },
+    {
+      "id": "zhihu",
+      "skill": "platform-write-zhihu",
+      "fields": [
+        "question_or_column",
+        "title",
+        "body",
+        "sources",
+        "topics"
+      ]
+    },
+    {
+      "id": "xiaohongshu",
+      "skill": "platform-write-xiaohongshu",
+      "fields": [
+        "title",
+        "body",
+        "cards",
+        "tags",
+        "sources"
+      ]
+    },
+    {
+      "id": "toutiao",
+      "skill": "platform-write-toutiao",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "sources"
+      ]
+    },
+    {
+      "id": "baijiahao",
+      "skill": "platform-write-baijiahao",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "sources",
+        "optional_faq"
+      ]
+    },
+    {
+      "id": "sohu",
+      "skill": "platform-write-sohu",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "sources"
+      ]
+    },
+    {
+      "id": "netease",
+      "skill": "platform-write-netease",
+      "fields": [
+        "title",
+        "body",
+        "sources",
+        "cover_brief"
+      ]
+    },
+    {
+      "id": "qq-media",
+      "skill": "platform-write-qq-media",
+      "fields": [
+        "title",
+        "summary",
+        "body",
+        "sources",
+        "category_suggestion"
+      ]
+    },
+    {
+      "id": "weibo",
+      "skill": "platform-write-weibo",
+      "fields": [
+        "format",
+        "title_or_lead",
+        "body",
+        "sources",
+        "topics"
+      ]
+    },
+    {
+      "id": "douyin",
+      "skill": "platform-write-douyin",
+      "fields": [
+        "format",
+        "title",
+        "script_or_cards",
+        "caption",
+        "visual_brief",
+        "sources"
+      ]
+    },
+    {
+      "id": "kuaishou",
+      "skill": "platform-write-kuaishou",
+      "fields": [
+        "title",
+        "script_or_body",
+        "shot_brief",
+        "caption",
+        "sources"
+      ]
+    },
+    {
+      "id": "channels",
+      "skill": "platform-write-channels",
+      "fields": [
+        "title",
+        "script",
+        "caption",
+        "shot_brief",
+        "sources"
+      ]
+    },
+    {
+      "id": "bilibili",
+      "skill": "platform-write-bilibili",
+      "fields": [
+        "format",
+        "title",
+        "body_or_script",
+        "chapters",
+        "description",
+        "sources"
+      ]
+    },
+    {
+      "id": "csdn",
+      "skill": "platform-write-csdn",
+      "fields": [
+        "title",
+        "body",
+        "method_or_data",
+        "sources",
+        "tags"
+      ]
+    },
+    {
+      "id": "website",
+      "skill": "platform-write-website",
+      "fields": [
+        "page_type",
+        "title",
+        "summary",
+        "body",
+        "sources",
+        "entity_facts",
+        "internal_link_suggestions"
+      ]
+    }
+  ]
+}

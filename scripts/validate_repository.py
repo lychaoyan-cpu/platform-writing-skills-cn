@@ -27,6 +27,7 @@ REQUIRED_FILES = {
     ".gitignore",
     ".github/workflows/validate.yml",
     "config/platforms.json",
+    "config/platform-fields.json",
     "config/repository.json",
     "schemas/manifest.schema.json",
     "schemas/project-profile.schema.json",

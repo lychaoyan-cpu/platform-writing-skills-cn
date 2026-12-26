@@ -148,6 +148,10 @@ python scripts/check_behavioral_fixture.py path/to/scenario.json
 
 `scripts/validate_repository.py` 会扫描每个文本文件中的高置信度 Secret 形态（私钥头、GitHub/OpenAI/AWS/Google/Slack Token 格式），以及值看起来像真实凭据的 `key = value` 赋值。赋值中的文档占位符——值含 `example`、`changeme`、`your-` 或为重复字符——予以豁免，避免贡献者被误报训练得无视检查；Token 类模式永不豁免。真阳性与良性近似样本的回归测试在 `tests/test_secret_scan.py`，私有 denylist（`PUBLICATION_DENYLIST_FILE`）行为不变。
 
+## 平台字段登记表
+
+`config/platform-fields.json` 按平台列出各 Skill 声明的编辑输出字段（例如知乎的 `question_or_column,title,body,sources,topics`），逐字提取自 Skill 原文，适配器无需再解析散文。每个平台另附独立 review 记录。字段长度与图片尺寸按任务时实际发布页确定，登记表里刻意不硬编码；发布仍不在范围内。`tests/test_platform_fields.py` 保证登记表、`config/platforms.json` 与各 SKILL.md 声明三者一致。
+
 ## 扩展新平台
 
 1. 从现有平台 Skill 的结构开始，但重新写平台特有组织方式。

@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Added
 
+- `config/platform-fields.json`: machine-readable registry of the editorial output fields each of the 16 platform skills declares in its SKILL.md, extracted verbatim (first step of the platform field adapters roadmap item; publishing stays out of scope, field lengths/sizes remain un-hardcoded). `tests/test_platform_fields.py` keeps the registry, `config/platforms.json`, and the SKILL.md declarations in sync, and the repository validator now requires the registry file.
 - macOS / Linux (bash) install instructions in `README.md` and `README.zh-CN.md`; installation was previously documented for Windows PowerShell only.
 
 ### Planned

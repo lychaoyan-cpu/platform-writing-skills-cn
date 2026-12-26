@@ -107,6 +107,10 @@ With no argument it checks the bundled scenario in `tests/fixtures/`. The checke
 
 `scripts/validate_repository.py` scans every text file for high-confidence secret shapes (private-key headers and GitHub/OpenAI/AWS/Google/Slack token formats) plus `key = value` assignments with real-looking values. Documentation placeholders in assignments — values containing `example`, `changeme`, `your-`, or repeated characters — are exempt so contributors are not trained to ignore the check; the token patterns are never exempted. Regression tests for both true positives and benign near misses live in `tests/test_secret_scan.py`, and the private denylist (`PUBLICATION_DENYLIST_FILE`) works as before.
 
+## Platform field registry
+
+`config/platform-fields.json` lists, per platform, the editorial output fields its skill declares (for example `question_or_column,title,body,sources,topics` for Zhihu), extracted verbatim so an adapter can consume them without parsing prose. Every platform also returns a separate review record. Field lengths and image sizes follow the actual publishing page at task time and are deliberately not hardcoded in the registry; publishing stays out of scope. `tests/test_platform_fields.py` keeps the registry, `config/platforms.json`, and the SKILL.md declarations in sync.
+
 ## Add a platform
 
 Create a `platform-write-<id>` skill, add UI metadata, register it in `config/platforms.json` and the orchestrator routing table, then rebuild and validate the manifest. Do not present editorial preferences as official platform rules. See [docs/adding-platform.md](docs/adding-platform.md).

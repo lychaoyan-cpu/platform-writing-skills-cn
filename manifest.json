@@ -117,7 +117,7 @@
       "path": "skills/platform-writing-orchestrator"
     }
   ],
-  "file_count": 94,
+  "file_count": 96,
   "files": [
     {
       "path": ".gitattributes",
@@ -156,8 +156,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4617,
-      "sha256": "e4e8296832c08c9ece268a8a03c6a272d13618f49a3c81556e9d22c7493ef8db"
+      "bytes": 5090,
+      "sha256": "f8730374e2396f062989b7668cffa9947c1b5d9152838c17b3102a93eb50554e"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -176,18 +176,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 6732,
-      "sha256": "e5450cd31ff149a17923de0f0352b5a32f04025208c5facb782a96006a05ce6f"
+      "bytes": 7334,
+      "sha256": "f8acd71063cd42ac608a77582f495e6637e0d26bffb11c830d1967026f586562"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 8297,
-      "sha256": "56b4f1a14766a201f7ffdbaedcdd54ddce4d394463c42aa7efc43465e42f4083"
+      "bytes": 8817,
+      "sha256": "08bb15d770839dfdd570e03f36bef3d47dcf8ebc9af5516ad5f1ced0d76151ac"
     },
     {
       "path": "SECURITY.md",
       "bytes": 1234,
       "sha256": "90f49db50de1a30e911affb5d0868bc92ac6537568a4cc0f7c20084abd6df03c"
+    },
+    {
+      "path": "config/platform-fields.json",
+      "bytes": 3636,
+      "sha256": "144d451676703a02dcbfac89c9100df60da164e163e591ac8496f21d24fa23bd"
     },
     {
       "path": "config/platforms.json",
@@ -306,8 +311,8 @@
     },
     {
       "path": "scripts/validate_repository.py",
-      "bytes": 12156,
-      "sha256": "82b154ec52f4c1c5a50d10dfc16ce3e8bdcd3a27779a63a53348157734c03ee3"
+      "bytes": 12191,
+      "sha256": "b9e3fe26add36978e1923c634e4ca052a62e75414ffcf849ff1f258ca390bd45"
     },
     {
       "path": "skills/platform-write-baijiahao/SKILL.md",
@@ -578,6 +583,11 @@
       "path": "tests/test_output_contract_validator.py",
       "bytes": 3205,
       "sha256": "396ee013e80aaeff90d265eb2d69a661d9665a762e8c3474b28540b3cce9c7ac"
+    },
+    {
+      "path": "tests/test_platform_fields.py",
+      "bytes": 2318,
+      "sha256": "e59d00bfab526ff5c3c4d2485f849cf454f217fab9de1fc9d8b3ee03435a6148"
     },
     {
       "path": "tests/test_secret_scan.py",
